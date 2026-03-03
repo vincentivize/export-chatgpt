@@ -1,0 +1,32 @@
+# Session / secrets
+auth.json
+.env
+.env.*
+
+# Local data (regenerate with build_chat_db.py + fetch_chats.py)
+chats.db
+html/
+
+# Your exported ChatGPT data (add your own files; don't commit personal chats)
+ChatGPT Links.rtf
+Export ChatGPT DataAll.html
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
