@@ -98,3 +98,21 @@ sqlite3 chats.db "SELECT created_at, name FROM chats WHERE created_at IS NOT NUL
 | `chats.db` | SQLite DB (chats + messages) |
 | `html/<chat_id>.html` | Saved page per chat |
 | `auth.json` | Playwright auth state (login session); add to `.gitignore` if you use git |
+
+## Publish on GitHub
+
+The repo is ready to push. **Create the repository on GitHub first**, then:
+
+```bash
+cd /path/to/export-chatgpt
+git remote add origin https://github.com/YOUR_USERNAME/export-chatgpt.git
+git branch -M main
+git push -u origin main
+```
+
+Or with SSH: `git@github.com:YOUR_USERNAME/export-chatgpt.git`.
+
+1. On GitHub: **New repository** → name e.g. `export-chatgpt` → **Create repository** (do not add README or .gitignore).
+2. Run the commands above with your username and repo name.
+
+`.gitignore` already excludes `auth.json`, `chats.db`, `html/`, and your `ChatGPT Links.rtf` / `Export ChatGPT DataAll.html` so personal data is not committed.
